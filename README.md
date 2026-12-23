@@ -30,7 +30,7 @@
 
 **[WSdAI影片創作平台](https://wavespeed.ai/?ref=se)** 是一個綜合性的 AI 模型聚合平台，它匯聚了市面上主流的各種 AI 大模型，包括各種圖片音訊影片生成模型等。使用方法也很簡單，進入它的網站後，使用你的 Google 或 GitHub 帳號登錄，然後先充值一點點錢，最低可以充 5 美元。
 
- 然後打開「AI 生成器」頁面就可以進行影片創作了，這裡我們要選擇 MiniMax H3 這款影片模型。[關於 MiniMax H3 模型的詳細介紹，可以點這裡看。](https://github.com/gaigaistudio/minimaxh3z]
+ 然後打開「AI 生成器」頁面就可以進行影片創作了，這裡我們要選擇 MiniMax H3 這款影片模型。[關於 MiniMax H3 模型的詳細介紹，可以點這裡看。](https://github.com/gaigaistudio/minimaxh3z)
 
  ![色情图片生成](2.jpg)
 
