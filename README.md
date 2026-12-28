@@ -50,6 +50,8 @@
 
  ![无审查大模型](venice.jpg)
 
- **鄭重聲明，這裡只是探討大尺度成人影片的技術方案路徑，並非鼓勵生成這類影片，請遵守當地法律法規**。
+ **[即註冊 WSdAI 平台，立即生成無審查 AI 影片](https://wavespeed.ai/?ref=se)**
+
+ 鄭重聲明，這裡只是探討大尺度成人影片的技術方案路徑，並非鼓勵生成這類影片，請遵守當地法律法規。
 
  [[18+] Complete Guide to Uncensored AI Video Generation: Top NSFW Tools & Step-by-Step Tutorial](https://github.com/gaigaistudio/18video)
