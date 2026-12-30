@@ -54,6 +54,9 @@
 
  鄭重聲明，這裡只是探討大尺度成人影片的技術方案路徑，並非鼓勵生成這類影片，請遵守當地法律法規。
 
- [[18+] Complete Guide to Uncensored AI Video Generation: Top NSFW Tools & Step-by-Step Tutorial](https://github.com/gaigaistudio/18video)
- 
- [【R18・閲覧注意】AIで過激なアダルト動画を生成する方法を徹底解説！完全保存版](https://github.com/gaigaistudio/sejp)
+ ## 相關閱讀
+
+ - [[18+] Complete Guide to Uncensored AI Video Generation: Top NSFW Tools & Step-by-Step Tutorial](https://github.com/gaigaistudio/18video)
+ - [【R18・閲覧注意】AIで過激なアダルト動画を生成する方法を徹底解説！完全保存版](https://github.com/gaigaistudio/sejp)
+ - [2027无审查大模型API购买渠道及使用教程，无限制AI大模型API接口购买](https://github.com/gaigaistudio/wsc)
+ - [2027便宜的MiniMax H3中转站推荐！大尺度视频生成首选！稳定靠谱](https://github.com/gaigaistudio/minimaxh3z)
