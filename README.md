@@ -55,4 +55,5 @@
  鄭重聲明，這裡只是探討大尺度成人影片的技術方案路徑，並非鼓勵生成這類影片，請遵守當地法律法規。
 
  [[18+] Complete Guide to Uncensored AI Video Generation: Top NSFW Tools & Step-by-Step Tutorial](https://github.com/gaigaistudio/18video)
+ 
  [【R18・閲覧注意】AIで過激なアダルト動画を生成する方法を徹底解説！完全保存版](https://github.com/gaigaistudio/sejp)
